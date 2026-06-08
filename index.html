@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claude Team 導入提案書 - インタラクティブプレゼンテーション</title>
+  <!-- SEO & Meta -->
+  <meta name="description" content="業務効率化、生産性向上、ナレッジ共有を実現する生成AI「Claude Team」の導入提案インタラクティブスライド。効果試算シミュレーター搭載。">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+  <!-- 背景グラデーション演出 -->
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+
+  <!-- アプリケーションコンテナ -->
+  <div class="app-container">
+    
+    <!-- ヘッダー（グローバルコントロール） -->
+    <header class="global-header">
+      <div class="logo">
+        <span class="logo-accent">Claude</span> <span class="logo-text">Team 導入提案</span>
+      </div>
+      <div class="header-controls">
+        <button id="theme-toggle" class="control-btn" title="テーマ切り替え" aria-label="テーマ切り替え">
+          <i data-lucide="sun" class="sun-icon"></i>
+          <i data-lucide="moon" class="moon-icon"></i>
+        </button>
+        <button id="fullscreen-toggle" class="control-btn" title="全画面表示" aria-label="全画面表示">
+          <i data-lucide="maximize"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- メインプレゼンテーションエリア -->
+    <main class="presentation-viewport">
+      <div class="slides-container" id="slides-container">
+        
+        <!-- SLIDE 01: タイトル・提案概要 -->
+        <section class="slide active" id="slide-1">
+          <div class="slide-content title-slide">
+            <div class="badge fade-in-up">PROPOSAL</div>
+            <h1 class="main-title fade-in-up delay-1">Claude Team 導入提案書</h1>
+            <p class="subtitle fade-in-up delay-2">～ 業務効率化、生産性向上、およびナレッジ活用の強化に向けて ～</p>
+            
+            <div class="proposal-summary-card glass-card fade-in-up delay-3">
+              <div class="card-icon"><i data-lucide="sparkles"></i></div>
+              <div class="card-text">
+                <h3>1. 提案概要</h3>
+                <p>当社の業務効率化、生産性向上、およびナレッジ活用の強化を目的として、生成AI「Claude Team」の導入を提案いたします。近年、生成AIは単なる文章作成ツールを超え、営業支援、議事録作成、提案書作成、情報検索など、幅広い業務の効率化を実現する<strong>「経営インフラ」</strong>へと進化しています。AIを活用した業務改革を推進し、限られた人員でより高い成果を創出できる組織への変革を目指します。</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SLIDE 02: 導入背景 -->
+        <section class="slide" id="slide-2">
+          <div class="slide-content">
+            <div class="slide-header">
+              <span class="slide-number">02</span>
+              <h2>2. 導入背景</h2>
+              <p class="slide-tagline">各部門で発生している深刻な業務課題</p>
+            </div>
+            
+            <div class="background-grid">
+              <!-- 営業部門 -->
+              <div class="glass-card dept-card">
+                <div class="dept-header">
+                  <div class="dept-icon sales"><i data-lucide="briefcase"></i></div>
+                  <h3>営業部門</h3>
+                </div>
+                <ul class="task-list">
+                  <li><i data-lucide="alert-circle"></i>提案書作成に膨大な時間がかかっている</li>
+                  <li><i data-lucide="alert-circle"></i>顧客ごとのカスタマイズ資料作成の負荷が高い</li>
+                  <li><i data-lucide="alert-circle"></i>日々のメールや報告書作成に追われている</li>
+                </ul>
+              </div>
+
+              <!-- 管理部門 -->
+              <div class="glass-card dept-card">
+                <div class="dept-header">
+                  <div class="dept-icon admin"><i data-lucide="settings"></i></div>
+                  <h3>管理部門</h3>
+                </div>
+                <ul class="task-list">
+                  <li><i data-lucide="alert-circle"></i>会議の議事録作成に多くの工数を割いている</li>
+                  <li><i data-lucide="alert-circle"></i>業務マニュアルの作成・更新が属人化している</li>
+                  <li><i data-lucide="alert-circle"></i>似たような社内問い合わせ対応に忙殺されている</li>
+                </ul>
+              </div>
+
+              <!-- 管理職 -->
+              <div class="glass-card dept-card">
+                <div class="dept-header">
+                  <div class="dept-icon exec"><i data-lucide="trending-up"></i></div>
+                  <h3>管理職</h3>
+                </div>
+                <ul class="task-list">
+                  <li><i data-lucide="alert-circle"></i>多忙を極め、情報収集や資料確認の時間がない</li>
+                  <li><i data-lucide="alert-circle"></i>会議に向けた事前準備に多くの時間を費やしている</li>
+                  <li><i data-lucide="alert-circle"></i>迅速な意思決定のためのデータ整理が追いつかない</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SLIDE 03: 導入目的 -->
+        <section class="slide" id="slide-3">
+          <div class="slide-content">
+            <div class="slide-header">
+              <span class="slide-number">03</span>
+              <h2>3. Claude導入の目的</h2>
+              <p class="slide-tagline">AI変革により達成を目指す3つのコア目標</p>
+            </div>
+            
+            <div class="objectives-container">
+              <!-- 目的1 -->
+              <div class="objective-card glass-card">
+                <div class="obj-number">01</div>
+                <h3>目的① 業務効率化</h3>
+                <p class="obj-desc">定型業務の劇的な時間削減</p>
+                <div class="obj-targets">
+                  <span class="target-tag">提案書作成</span>
+                  <span class="target-tag">メール作成</span>
+                  <span class="target-tag">議事録作成</span>
+                  <span class="target-tag">報告書作成</span>
+                  <span class="target-tag">マニュアル作成</span>
+                </div>
+              </div>
+
+              <!-- 目的2 -->
+              <div class="objective-card glass-card">
+                <div class="obj-number">02</div>
+                <h3>目的② ナレッジ共有</h3>
+                <p class="obj-desc">属人化している知識を組織資産化</p>
+                <div class="obj-targets">
+                  <span class="target-tag">営業ノウハウ</span>
+                  <span class="target-tag">技術情報</span>
+                  <span class="target-tag">社内規程</span>
+                  <span class="target-tag">業務手順</span>
+                </div>
+              </div>
+
+              <!-- 目的3 -->
+              <div class="objective-card glass-card">
+                <div class="obj-number">03</div>
+                <h3>目的③ 人材不足対策</h3>
+                <p class="obj-desc">AIとの協働による生産性最大化</p>
+                <div class="obj-info">
+                  <p>「一人あたり」の付加価値生産性を引き上げ、労働人口減少期における競争力を維持・向上させます。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SLIDE 04: 選定理由 -->
+        <section class="slide" id="slide-4">
+          <div class="slide-content">
+            <div class="slide-header">
+              <span class="slide-number">04</span>
+              <h2>4. Claude Teamを選定する理由</h2>
+              <p class="slide-tagline">ビジネス用途に最適化された世界最高峰の生成AI</p>
+            </div>
+            
+            <div class="reasons-grid">
+              <!-- 理由1 -->
+              <div class="reason-card glass-card">
+                <div class="reason-icon"><i data-lucide="pencil-line"></i></div>
+                <h3>① 高品質な文章生成</h3>
+                <p>提案書、報告書、メール、マニュアル作成において、極めて自然で論理的、かつビジネスレベルで実用的な出力品質を誇ります。</p>
+              </div>
+
+              <!-- 理由2 -->
+              <div class="reason-card glass-card">
+                <div class="reason-icon"><i data-lucide="shield-check"></i></div>
+                <h3>② 万全のセキュリティ</h3>
+                <p>入力データは学習に一切利用されません。管理者機能、SSO対応、柔軟な権限管理など、エンタープライズ基準を満たしています。</p>
+              </div>
+
+              <!-- 理由3 -->
+              <div class="reason-card glass-card">
+                <div class="reason-icon"><i data-lucide="file-text"></i></div>
+                <h3>③ 圧倒的な長文処理能力</h3>
+                <p>200Kコンテキスト（文庫本約1冊分）に対応。大量の提案資料、複雑な契約書、長大なマニュアルを丸ごと読み込ませて分析・作成が可能です。</p>
+              </div>
+
+              <!-- 理由4 -->
+              <div class="reason-card glass-card">
+                <div class="reason-icon"><i data-lucide="layers"></i></div>
+                <h3>④ Microsoft 365との親和性</h3>
+                <p>Word、Excel、PowerPoint、Outlook等のデータ形式との親和性が高く、オフィスソフトと連携したシームレスな業務運用が可能です。</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SLIDE 05: 想定活用シーン -->
+        <section class="slide" id="slide-5">
+          <div class="slide-content">
+            <div class="slide-header">
+              <span class="slide-number">05</span>
+              <h2>5. 想定活用シーン</h2>
+              <p class="slide-tagline">導入によって劇的に変化する業務のビフォー・アフター</p>
+            </div>
+            
+            <!-- インタラクティブなBefore/Afterトグル -->
+            <div class="scene-toggle-container">
+              <button class="scene-toggle-btn active" id="btn-sales">営業部門</button>
+              <button class="scene-toggle-btn" id="btn-admin">管理部門</button>
+              <button class="scene-toggle-btn" id="btn-exec">経営層</button>
+            </div>
+
+            <div class="scene-viewer">
+              <!-- 営業部門のシーン -->
+              <div class="scene-slide active" id="scene-sales">
+                <div class="scene-title-row">
+                  <i data-lucide="briefcase"></i>
+                  <h3>営業部門の提案書作成業務</h3>
+                </div>
+                <div class="comparison-grid">
+                  <div class="comparison-card before">
+                    <div class="comp-header">BEFORE</div>
+                    <div class="comp-time">3時間</div>
+                    <p class="comp-desc">顧客のニーズ整理から提案書のドラフト作成、推敲までをすべて手作業で行い、多大な時間とエネルギーを消費。</p>
+                  </div>
+                  <div class="arrow-indicator"><i data-lucide="chevrons-right"></i></div>
+                  <div class="comparison-card after">
+                    <div class="comp-header">AFTER</div>
+                    <div class="comp-time">30分 〜 1時間</div>
+                    <p class="comp-desc">Claudeに骨子と顧客情報を入力し、数秒でドラフトを自動生成。人間は「最終調整」と「戦略的付加価値の追加」に集中。</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 管理部門のシーン -->
+              <div class="scene-slide" id="scene-admin">
+                <div class="scene-title-row">
+                  <i data-lucide="settings"></i>
+                  <h3>管理部門の議事録作成業務</h3>
+                </div>
+                <div class="comparison-grid">
+                  <div class="comparison-card before">
+                    <div class="comp-header">BEFORE</div>
+                    <div class="comp-time">60分</div>
+                    <p class="comp-desc">会議の録音を聞き返しながらメモを起こし、体裁を整えて要約を作成する作業に、毎度多大な時間を浪費。</p>
+                  </div>
+                  <div class="arrow-indicator"><i data-lucide="chevrons-right"></i></div>
+                  <div class="comparison-card after">
+                    <div class="comp-header">AFTER</div>
+                    <div class="comp-time">10 〜 15分</div>
+                    <p class="comp-desc">音声文字起こしテキストをそのままClaudeに流し込み、一瞬で「論点整理」「ToDoリスト」「決定事項」を整理した美しい議事録が完成。</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 経営層のシーン -->
+              <div class="scene-slide" id="scene-exec">
+                <div class="scene-title-row">
+                  <i data-lucide="trending-up"></i>
+                  <h3>経営層・管理職の情報整理業務</h3>
+                </div>
+                <div class="comparison-grid">
+                  <div class="comparison-card before">
+                    <div class="comp-header">BEFORE</div>
+                    <div class="comp-time">2時間</div>
+                    <p class="comp-desc">業界動向、社内報告書、競合情報などの大量のレポートに目を通し、エッセンスを抽出するのに時間がかかっていた。</p>
+                  </div>
+                  <div class="arrow-indicator"><i data-lucide="chevrons-right"></i></div>
+                  <div class="comparison-card after">
+                    <div class="comp-header">AFTER</div>
+                    <div class="comp-time">30分</div>
+                    <p class="comp-desc">複数の関連レポートをClaudeに一括で読み込ませ、要点の抽出、リスク要因の洗い出し、自社への影響分析をスピーディに完了。</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SLIDE 06: 導入効果試算 -->
+        <section class="slide" id="slide-6">
+          <div class="slide-content">
+            <div class="slide-header">
+              <span class="slide-number">06</span>
+              <h2>6. 導入効果試算（ROI）</h2>
+              <p class="slide-tagline">極めて高い投資対効果（ROI）を実感してください</p>
+            </div>
+            
+            <div class="roi-simulator-grid">
+              <!-- シミュレーター操作パネル -->
+              <div class="glass-card simulator-controls">
+                <h3><i data-lucide="sliders"></i> 効果シミュレーター</h3>
+                <p class="sim-help-text">スライダーを動かして、自社に合わせた効果を試算できます。</p>
+                
+                <div class="control-group">
+                  <label for="users-range">利用人数: <span id="users-val" class="param-val">10</span> 名</label>
+                  <input type="range" id="users-range" min="3" max="100" value="10" step="1">
+                  <div class="range-labels"><span>3名</span><span>50名</span><span>100名</span></div>
+                </div>
+
+                <div class="control-group">
+                  <label for="time-range">1人あたりの1日削減時間: <span id="time-val" class="param-val">30</span> 分</label>
+                  <input type="range" id="time-range" min="10" max="120" value="30" step="5">
+                  <div class="range-labels"><span>10分</span><span>60分</span><span>120分</span></div>
+                </div>
+
+                <div class="control-group">
+                  <label for="wage-range">想定時給換算: <span id="wage-val" class="param-val">2,000</span> 円</label>
+                  <input type="range" id="wage-range" min="1500" max="5000" value="2000" step="100">
+                  <div class="range-labels"><span>1,500円</span><span>3,000円</span><span>5,000円</span></div>
+                </div>
+                
+                <div class="preset-box">
+                  <span class="preset-label">標準プラン前提:</span>
+                  <p>Claude Team Standard 月額費用: <strong>約29,000円</strong> (10名)</p>
+                </div>
+              </div>
+
+              <!-- シミュレーター結果表示 -->
+              <div class="glass-card simulator-results">
+                <h3><i data-lucide="pie-chart"></i> 試算結果 (月間換算)</h3>
+                
+                <div class="result-cards-container">
+                  <div class="result-mini-card">
+                    <div class="res-icon"><i data-lucide="clock"></i></div>
+                    <div class="res-info">
+                      <span class="res-label">削減時間 (合計)</span>
+                      <span class="res-num" id="res-hours">100</span><span class="res-unit">時間/月</span>
+                      <span class="res-sub">1日計 <strong id="res-hours-day">5</strong> 時間削減</span>
+                    </div>
+                  </div>
+
+                  <div class="result-mini-card">
+                    <div class="res-icon money"><i data-lucide="japanese-yen"></i></div>
+                    <div class="res-info">
+                      <span class="res-label">人件費換算効果</span>
+                      <span class="res-num text-gradient" id="res-money">200,000</span><span class="res-unit">円/月</span>
+                      <span class="res-sub">月20営業日換算</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- ROIゲージ・インジケーター -->
+                <div class="roi-metric-container">
+                  <div class="roi-circle-container">
+                    <svg class="roi-svg" viewBox="0 0 100 100">
+                      <circle class="bg" cx="50" cy="50" r="40"></circle>
+                      <circle class="meter" cx="50" cy="50" r="40" id="roi-progress-arc"></circle>
+                    </svg>
+                    <div class="roi-value-overlay">
+                      <span class="roi-percent-label">ROI</span>
+                      <span class="roi-percent" id="res-roi">690</span><span class="roi-percent-unit">%</span>
+                    </div>
+                  </div>
+                  <div class="roi-comparison">
+                    <div class="comp-row">
+                      <span>月額コスト:</span>
+                      <span class="cost-val" id="res-cost">29,000円</span>
+                    </div>
+                    <div class="comp-row font-bold">
+                      <span>月間効果額:</span>
+                      <span class="profit-val" id="res-profit">200,000円</span>
+                    </div>
+                    <div class="comp-divider"></div>
+                    <p class="roi-verdict">投資額の約 <strong id="res-ratio">6.9</strong> 倍の価値を毎月創出</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SLIDE 07: 導入スケジュール -->
+        <section class="slide" id="slide-7">
+          <div class="slide-content">
+            <div class="slide-header">
+              <span class="slide-number">07</span>
+              <h2>7. 導入スケジュール</h2>
+              <p class="slide-tagline">3ステップで迅速かつ安全に全社導入を完了</p>
+            </div>
+            
+            <div class="schedule-timeline">
+              <!-- Phase 1 -->
+              <div class="timeline-step glass-card">
+                <div class="step-badge">Phase 1</div>
+                <h3>試験導入</h3>
+                <div class="step-duration"><i data-lucide="calendar"></i> 期間：1ヶ月</div>
+                <div class="step-divider"></div>
+                <ul class="step-details">
+                  <li><strong>対象:</strong> 営業、管理部門、管理職の選抜メンバー（10名規模）</li>
+                  <li>主要業務での実用検証・フィードバック収集</li>
+                  <li>効果の初期測定</li>
+                </ul>
+              </div>
+
+              <!-- Arrow -->
+              <div class="timeline-arrow"><i data-lucide="chevrons-right"></i></div>
+
+              <!-- Phase 2 -->
+              <div class="timeline-step glass-card">
+                <div class="step-badge active">Phase 2</div>
+                <h3>利用ルール整備</h3>
+                <div class="step-duration"><i data-lucide="shield"></i> 安全な活用基盤の構築</div>
+                <div class="step-divider"></div>
+                <ul class="step-details">
+                  <li><strong>情報管理ルールの策定:</strong> 入力禁止データの定義</li>
+                  <li><strong>利用ガイドライン作成:</strong> 著作権や倫理の遵守事項</li>
+                  <li><strong>社内プロンプト集の整備:</strong> 成果の出るプロンプトの共有化</li>
+                </ul>
+              </div>
+
+              <!-- Arrow -->
+              <div class="timeline-arrow"><i data-lucide="chevrons-right"></i></div>
+
+              <!-- Phase 3 -->
+              <div class="timeline-step glass-card">
+                <div class="step-badge">Phase 3</div>
+                <h3>全社展開</h3>
+                <div class="step-duration"><i data-lucide="users"></i> 生産性改革の最大化</div>
+                <div class="step-divider"></div>
+                <ul class="step-details">
+                  <li>各部門・対象部署へ順次ライセンスを拡大</li>
+                  <li>社内勉強会・トレーニングの実施</li>
+                  <li>継続的な活用事例の共有と活用格差の解消</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SLIDE 08: 想定リスクと対策 -->
+        <section class="slide" id="slide-8">
+          <div class="slide-content">
+            <div class="slide-header">
+              <span class="slide-number">08</span>
+              <h2>8. 想定リスクと対策</h2>
+              <p class="slide-tagline">懸念事項を先回りして解決し、安全な運用を実現します</p>
+            </div>
+            
+            <div class="risks-container">
+              <!-- Risk 1 -->
+              <div class="flip-card">
+                <div class="flip-card-inner">
+                  <div class="flip-card-front glass-card">
+                    <div class="risk-badge"><i data-lucide="alert-triangle"></i> リスク ①</div>
+                    <h3>誤情報の出力</h3>
+                    <p class="risk-explanation">生成AIは時として事実と異なる「もっともらしい嘘（ハルシネーション）」を出力することがあります。</p>
+                    <span class="hover-hint"><i data-lucide="refresh-cw"></i> ホバーで対策を表示</span>
+                  </div>
+                  <div class="flip-card-back glass-card">
+                    <div class="mit-label">対策</div>
+                    <p class="mit-title">人による確認の必須化</p>
+                    <p class="mit-desc">重要テキストや顧客向け数値は、<strong>必ず人間の目でクロスチェックすることを業務ルールとして義務付け</strong>ます。AIはあくまで下書き作成者であり、人間が最終承認者（編集長）です。</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Risk 2 -->
+              <div class="flip-card">
+                <div class="flip-card-inner">
+                  <div class="flip-card-front glass-card">
+                    <div class="risk-badge"><i data-lucide="lock"></i> リスク ②</div>
+                    <h3>情報漏洩の懸念</h3>
+                    <p class="risk-explanation">機密情報や個人データ、インサイダーに関わる情報が外部サーバーへ送信・漏洩する懸念。</p>
+                    <span class="hover-hint"><i data-lucide="refresh-cw"></i> ホバーで対策を表示</span>
+                  </div>
+                  <div class="flip-card-back glass-card">
+                    <div class="mit-label security">対策</div>
+                    <p class="mit-title">入力ガイドラインの策定</p>
+                    <p class="mit-desc">Claude Teamプランは<strong>入力データを学習に利用しない契約</strong>ですが、万全を期して「個人情報・顧客の機密データは直接入力しない」という明確な禁止ルールを策定し徹底します。</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Risk 3 -->
+              <div class="flip-card">
+                <div class="flip-card-inner">
+                  <div class="flip-card-front glass-card">
+                    <div class="risk-badge"><i data-lucide="user-x"></i> リスク ③</div>
+                    <h3>利用定着の不足</h3>
+                    <p class="risk-explanation">ライセンスを配布したものの、使い方が分からず従来のやり方に終始して使われないリスク。</p>
+                    <span class="hover-hint"><i data-lucide="refresh-cw"></i> ホバーで対策を表示</span>
+                  </div>
+                  <div class="flip-card-back glass-card">
+                    <div class="mit-label">対策</div>
+                    <p class="mit-title">体系的な研修・支援体制</p>
+                    <p class="mit-desc">初期導入メンバーを中心に、業務に直結する<strong>ハンズオン実務研修や定期勉強会を開催</strong>します。さらに、日常的に質問できるチャネル（Teams等）を開設して利用を後押しします。</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Risk 4 -->
+              <div class="flip-card">
+                <div class="flip-card-inner">
+                  <div class="flip-card-front glass-card">
+                    <div class="risk-badge"><i data-lucide="combine"></i> リスク ④</div>
+                    <h3>部署ごとの活用格差</h3>
+                    <p class="risk-explanation">活用意欲の高い一部の部署だけが恩恵を受け、他部署が取り残されるという二極化現象。</p>
+                    <span class="hover-hint"><i data-lucide="refresh-cw"></i> ホバーで対策を表示</span>
+                  </div>
+                  <div class="flip-card-back glass-card">
+                    <div class="mit-label">対策</div>
+                    <p class="mit-title">成功事例の共有と平準化</p>
+                    <p class="mit-desc">隔週や月次で各部署の<strong>「ベストプラクティス」や「汎用プロンプト集」を全社ナレッジとして共有</strong>します。部署ごとの利用ログを分析し、支援が必要な箇所へ個別サポートを行います。</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SLIDE 09: 投資判断 -->
+        <section class="slide" id="slide-9">
+          <div class="slide-content decision-slide">
+            <div class="slide-header text-center">
+              <span class="slide-number">09</span>
+              <h2>9. 投資判断・結論</h2>
+            </div>
+            
+            <div class="decision-main glass-card">
+              <div class="decision-quote">
+                <i data-lucide="quote" class="quote-icon"></i>
+                <p>Claude Teamは単なる「AIツール」ではありません。社員一人ひとりの業務を最大化し、思考を加速させる<strong>究極の「デジタルアシスタント」</strong>である。</p>
+              </div>
+
+              <div class="decision-grid">
+                <!-- 期待効果 -->
+                <div class="effects-list-box">
+                  <h4><i data-lucide="check-circle2"></i> 期待できる5大効果</h4>
+                  <ul class="clean-list">
+                    <li><i data-lucide="chevron-right"></i>提案書作成時間の劇的な削減 (3h ➔ 30m)</li>
+                    <li><i data-lucide="chevron-right"></i>議事録作成・要約など会議関連業務の効率化</li>
+                    <li><i data-lucide="chevron-right"></i>社内ナレッジの組織資産化と共有促進</li>
+                    <li><i data-lucide="chevron-right"></i>一人あたりの労働生産性の圧倒的な向上</li>
+                    <li><i data-lucide="chevron-right"></i>労働人口減少における人材不足対策の推進</li>
+                  </ul>
+                </div>
+
+                <!-- 投資方針 -->
+                <div class="next-step-box">
+                  <h4><i data-lucide="rocket"></i> 次の一歩</h4>
+                  <p class="step-summary">まずは安全に<strong>「10名規模での試験導入」</strong>を行い、明確な効果測定（ROIの実証）を経て、全社展開へとシフトすることを強く提案いたします。</p>
+                  <div class="action-highlight">
+                    <span class="highlight-title">提案決議</span>
+                    <p>Claude Teamを導入し、当社の次世代AI変革の第一歩を共に踏み出しましょう。</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- フッター（スライド操作・プログレス） -->
+    <footer class="global-footer">
+      <div class="progress-bar-container">
+        <div class="progress-bar" id="progress-bar"></div>
+      </div>
+      
+      <div class="footer-controls">
+        <div class="slide-controls">
+          <button id="prev-btn" class="nav-btn" title="前のスライド (← キー)" aria-label="前のスライド"><i data-lucide="chevron-left"></i></button>
+          <div class="slide-indicator">
+            <span id="current-slide">1</span> / <span id="total-slides">9</span>
+          </div>
+          <button id="next-btn" class="nav-btn" title="次のスライド (→ キー または Space)" aria-label="次のスライド"><i data-lucide="chevron-right"></i></button>
+        </div>
+        
+        <div class="keyboard-hint">
+          <span>操作方法: <kbd>←</kbd> <kbd>→</kbd> キー / <kbd>Space</kbd> / ホイール</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Javascript -->
+  <script src="app.js"></script>
+</body>
+</html>
